@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>無料セルフチェック集｜性格診断（MBTI風・Big Five）とストレス・睡眠チェック</title>
+<meta name="description" content="登録不要・無料のセルフチェック集。MBTI風の16タイプ診断、性格5因子（Big Five）、ストレス・睡眠チェック、不注意・多動傾向のセルフチェックができます。結果はあなたの端末だけに保存されます。">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="無料セルフチェック集｜性格診断とストレス・睡眠チェック">
+<meta property="og:description" content="登録不要。MBTI風・Big Five・ストレス・睡眠・傾向チェック。結果は端末内だけに保存。">
+<meta name="twitter:card" content="summary">
+<meta name="claude:search" content="日本語のセルフチェック2種をまとめたページ。日常の困りごとから不注意と多動・衝動の傾向を見るチェックと、4軸で16タイプのどれに近いかを見るMBTI風チェック。登録不要で、途中保存と履歴は端末内のみ。診断ではない。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2233;--sub:#667;--ac:#5b5bf0;--ac2:#e08a2c;--bd:#dde0ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161f;--card:#1e2130;--tx:#eceefa;--sub:#9aa0b8;--ac:#8484ff;--ac2:#f0a84e;--bd:#33374d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161f;--card:#1e2130;--tx:#eceefa;--sub:#9aa0b8;--ac:#8484ff;--ac2:#f0a84e;--bd:#33374d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.6}
+main{max-width:520px;margin:0 auto;padding:20px 16px 40px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px}
+h1{font-size:1.4rem;margin:0 0 8px}h2{font-size:1.05rem;margin:18px 0 6px}
+p{margin:8px 0}.sub{color:var(--sub);font-size:.9rem}
+button{font:inherit;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 16px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);color:var(--tx)}
+.opt:hover{border-color:var(--ac)}
+.ctr{text-align:center;color:var(--sub)}
+.go{background:var(--ac);color:#fff;border:0;border-radius:12px;padding:14px 22px;margin-top:14px;width:100%;font-weight:600}
+.bar{height:8px;background:var(--bd);border-radius:4px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;background:var(--ac);transition:width .3s}
+.q{font-size:1.15rem;font-weight:600;margin:6px 0 12px}
+.type{font-size:3rem;font-weight:700;color:var(--ac);text-align:center;letter-spacing:.08em;margin:4px 0 0}
+.nm{text-align:center;font-weight:600;font-size:1.1rem}
+.row{display:flex;justify-content:space-between;font-size:.92rem;margin-top:12px}
+.m{height:14px;background:var(--bd);border-radius:7px;overflow:hidden;margin:4px 0 2px}
+.m i{display:block;height:100%}
+.box{border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin-top:16px;font-size:.92rem}
+ul{padding-left:1.2em;margin:6px 0}
+textarea,input{display:block;width:100%;font:inherit;font-size:.85rem;padding:10px;border:1.5px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);margin:6px 0;word-break:break-all}
+.note{font-size:.85rem;color:var(--sub);margin-top:16px}
+</style>
+</head>
+<body>
+<main><div id="app" class="card"><h1>セルフチェック集</h1><p>登録不要・無料で、次のセルフチェックができます。回答と結果は、あなたの端末の中だけに保存されます。</p><ul><li>気になる傾向のセルフチェック（不注意・多動・衝動。ADHDの診断ではありません）</li><li>16タイプ性格チェック（MBTI風・公式検査ではありません）</li><li>ストレス・睡眠チェック</li><li>性格5因子チェック（Big Five）</li></ul><noscript><p>このページを使うにはJavaScriptを有効にしてください。</p></noscript></div></main>
+<script>
+var TC=[["A","うっかりミス（見直し忘れ、聞き違いなど）が多い"],["A","人の話を聞いているつもりでも、別のことを考えて内容を聞き逃す"],["A","作業や予定を順序立てて進めるのが苦手で、締め切りに遅れがち"],["A","鍵・スマホ・書類などをよくなくす、置き場所を忘れる"],["A","集中力が要る作業は、なかなか取りかかれず先延ばしにしてしまう"],["A","約束や支払い、用事などの日常の予定を忘れてしまう"],["H","座っているべき場面で、そわそわして手足を動かしてしまう"],["H","じっとしているのが苦痛で、席を立ちたくなる"],["H","静かに休むのが苦手で、いつも動いていないと落ち着かない"],["H","相手の話を最後まで待てず、つい口をはさんでしまう"],["H","順番待ちや行列がとても苦手"],["H","よく考えずに、衝動的に買い物や決断をしてしまう"]];
+var MB=[[0,1,"初対面の人にも、自分から話しかけるのは苦にならない"],[0,-1,"休日は、人と会うより一人で過ごしたほうが回復する"],[0,1,"大勢が集まる場にいると、元気が出る"],[0,-1,"考えをまとめてから話したい。話しながら考えるのは苦手"],[1,1,"抽象的な理論より、具体的な事実や経験を重視する"],[1,-1,"まだ形のない可能性やアイデアを考えるのが好き"],[1,1,"新しいやり方より、実績のあるやり方を選びたい"],[1,-1,"話をしていると、連想でどんどん話題が飛ぶ"],[2,1,"決めるときは、気持ちよりも論理や理屈を優先する"],[2,-1,"相手の気持ちを考えて、はっきり言うのをためらうことが多い"],[2,1,"議論では、調和よりも正しさのほうが大事だと思う"],[2,-1,"困っている人を見ると、つい力になりたくなる"],[3,1,"予定は事前に決めて、そのとおりに進めたい"],[3,-1,"計画よりも、その場の流れで動くほうが性に合う"],[3,1,"締め切りより前に、余裕をもって終わらせたい"],[3,-1,"やることの順番は、気分で変えたくなる"],
+[0,1,"人と話していると、考えが整理されることが多い"],[0,-1,"少人数や一対一のほうが、本音で話しやすい"],[0,1,"新しい人間関係を広げるのが好き"],[0,-1,"人に会ったあとは、一人の時間がほしくなる"],
+[1,1,"説明は、具体例や手順があるほうが理解しやすい"],[1,-1,"物事の裏にある意味やパターンが気になる"],[1,1,"現実的で、実際に役立つかどうかを重視する"],[1,-1,"将来の可能性や、まだない未来を想像するのが好き"],
+[2,1,"人を評価するときは、公平さと客観性を大切にする"],[2,-1,"相手が傷つかないか、言い方を細かく気にする"],[2,1,"感情的な場面でも、つい冷静に分析してしまう"],[2,-1,"人の気持ちの変化に、すぐ気づく"],
+[3,1,"物の置き場所や身の回りは、きちんと整えておきたい"],[3,-1,"予定が変わっても、あまり気にならない"],[3,1,"物事は、早めに結論を出してすっきりしたい"],[3,-1,"選択肢は、ぎりぎりまで開けておきたい"]];
+var AX=["EI","SN","TF","JP"];
+var TY={ISTJ:["堅実な管理人","ルールと責任を大切にし、約束を確実に守るタイプ。"],ISFJ:["やさしい守り手","身近な人を丁寧に支える、気配りのタイプ。"],INFJ:["静かな理想家","人の内面を深く理解し、理想に向けて静かに動くタイプ。"],INTJ:["戦略の設計者","長期の見通しを立て、仕組みから整えていくタイプ。"],ISTP:["冷静な職人","状況を見極め、手を動かして問題を解くタイプ。"],ISFP:["感性の旅人","自分の感覚を大切にし、穏やかに自由を好むタイプ。"],INFP:["夢見る詩人","価値観を大事にし、想像力で意味を見つけるタイプ。"],INTP:["探究する思索家","仕組みや理屈を考え抜くのが好きなタイプ。"],ESTP:["行動派の冒険者","まず動いて、その場の状況に強いタイプ。"],ESFP:["ムードメーカー","場を明るくし、今を楽しむのが得意なタイプ。"],ENFP:["ひらめきの発信者","新しい発想と人への関心で周りを巻き込むタイプ。"],ENTP:["発想の挑戦者","議論と新しい試みが好きな、アイデア豊富なタイプ。"],ESTJ:["頼れる統率者","段取りよく物事をまとめ、周りを引っ張るタイプ。"],ESFJ:["世話好きの調整役","人の輪を大切にし、場をまとめるのが得意なタイプ。"],ENFJ:["人を導く先生","人の成長を後押しし、チームを前に進めるタイプ。"],ENTJ:["目標への指揮官","目標を決めて、計画と実行で押し進めるタイプ。"]};
+var TD={ISTJ:["責任感が強く、段取りと継続が得意","急な変更や、あいまいな指示にストレスを感じやすい","経理・法務・品質管理・事務・運営管理"],ISFJ:["気配りが細かく、人を支える力が高い","頼まれると断れず、抱え込みやすい","看護・教育・事務・サポート職・福祉"],INFJ:["洞察力があり、人の可能性を見つけられる","理想が高く、一人で背負い込みやすい","カウンセラー・編集・教育・企画・研究"],INTJ:["先を読み、仕組みを設計して進められる","感情面への配慮が後回しになりやすい","戦略立案・エンジニア・研究・経営企画"],ISTP:["状況判断が速く、実践的に問題を解ける","長期の計画や、気持ちを言葉にするのが苦手","技術職・整備・エンジニア・調査・クラフト"],ISFP:["感性が豊かで、人に寄り添い穏やか","対立や、強い締め付けが苦手","デザイン・美容・料理・音楽・ケア職"],INFP:["価値観が一貫し、創造力と共感力が高い","現実的な手続きや、批判を引きずりやすい","ライター・心理・デザイン・企画・教育"],INTP:["分析力が高く、独自の発想で本質を突く","実行や締め切り、雑談が後回しになりやすい","研究・開発・データ分析・設計・戦略"],ESTP:["行動が速く、場の空気や状況に強い","長い準備や、細かい確認を飛ばしがち","営業・起業・現場管理・イベント・救急"],ESFP:["明るく、人を楽しませて場を和ませる","計画や、長期の見通しが後回しになりやすい","接客・エンタメ・広報・営業・イベント"],ENFP:["発想が豊かで、人を巻き込み前向きに動かす","飽きやすく、細かい作業を残しがち","企画・広報・教育・コーチング・起業"],ENTP:["発想力と議論力が高く、変化に強い","ルーティンや、最後の詰めが苦手","企画・コンサル・起業・開発・営業"],ESTJ:["段取りがよく、組織をまとめて成果を出す","柔軟さや、相手の感情への配慮が不足しがち","管理職・運営・経営・法務・行政"],ESFJ:["人の輪を大切にし、場を調整して支える","批判に敏感で、周りに合わせすぎやすい","教育・看護・人事・接客・事務・福祉"],ENFJ:["人の成長を引き出し、チームをまとめる","他人を優先して、自分の疲れに気づきにくい","教育・人事・コーチ・広報・マネジメント"],ENTJ:["目標を決めて、計画と実行で押し進める","強引になり、周りの気持ちを見落としやすい","経営・マネジメント・コンサル・起業・法務"]};
+var CP={ISTJ:"ESFP ESTP",ISFJ:"ESFP ESTP",INFJ:"ENFP ENTP",INTJ:"ENFP ENTP",ISTP:"ESFJ ESTJ",ISFP:"ENFJ ESFJ",INFP:"ENFJ ENTJ",INTP:"ENTJ ESTJ",ESTP:"ISFJ ISTJ",ESFP:"ISTJ ISFJ",ENFP:"INFJ INTJ",ENTP:"INFJ INTJ",ESTJ:"ISTP INTP",ESFJ:"ISFP ISTP",ENFJ:"INFP ISFP",ENTJ:"INTP INFP"};
+function dt(ty){var d=TD[ty];return "<h2>強み</h2><p>"+d[0]+"</p><h2>苦手になりやすいこと</h2><p>"+d[1]+"</p><h2>向いている仕事・役割</h2><p>"+d[2]+"</p>"}
+var AN=["人づきあいのペース","物事の捉え方","判断の基準","計画の進め方"];
+function why(a,b){var s=[],d=[];AN.forEach(function(n,k){(a.charAt(k)==b.charAt(k)?s:d).push(n)});return (s.length?"共通するのは"+s.join("、")+"。":"")+(d.length?"違うのは"+d.join("、")+"で、お互いの足りない面を補い合えます。違いは誤解のもとにもなるので、言葉にして伝え合うと◎。":"")}
+function cpt(ty){return "<h2>相性のよいとされるタイプ</h2><ul>"+CP[ty].split(" ").map(function(c){return "<li><b>"+c+"</b>（"+TY[c][0]+"）<br><span class='sub'>"+why(ty,c)+"</span></li>"}).join("")+"</ul><p class='sub'>一般に語られる組み合わせで、科学的な根拠は限られています。どのタイプ同士でも、良い関係は築けます。</p>"}
+function bar(l,r,p,c1,c2){return "<div class='row'><span>"+l+"</span><span>"+r+"</span></div><div class='m'"+(c2?" style='background:"+c2+"'":"")+"><i style='width:"+p+"%;background:"+c1+"'></i></div>"}
+function lv(s){return s>=12?"強め":s>=7?"ある程度":"低め"}
+var TS={
+tc:{n:"気になる傾向のセルフチェック",s:"傾向チェック",d:"不注意と多動・衝動の2つの傾向を見ます（12問・約3分）",Q:TC,
+L:["まったくない","たまにある","よくある","ほぼいつも"],
+intro:"<p>日常の困りごと<b>12項目</b>に、<b>最近6か月</b>の自分に近いものを選んでください。「不注意」と「多動・衝動」の2つの傾向を、別々に見ます。</p><div class='box'><b>これは診断ではありません。</b>ADHDかどうかは、医師などが問診や生育歴をもとに判断します。この結果は、相談のきっかけとして使うものです。</div>",
+res:function(ans){
+var a=0,h=0,hi=[];
+ans.forEach(function(v,k){if(TC[k][0]=="A")a+=v;else h+=v;if(v==3)hi.push(TC[k][1])});
+var p;
+if(a>=12&&h>=12)p="不注意と多動・衝動の両方が強めに出ています。";
+else if(a>=12)p="不注意の傾向が中心に出ています。";
+else if(h>=12)p="多動・衝動の傾向が中心に出ています。";
+else if(Math.max(a,h)>=7)p=a==h?"不注意と多動・衝動が、同じくらいある程度出ています。":(a>h?"不注意":"多動・衝動")+"の傾向が、ある程度出ています。";
+else p="どちらの傾向も、目立って高くはありません。";
+var s="<h1>結果</h1><p><b>"+p+"</b></p>"+bar("不注意",a+" / 18（"+lv(a)+"）",a/18*100,"var(--ac)")+bar("多動・衝動",h+" / 18（"+lv(h)+"）",h/18*100,"var(--ac2)");
+if(hi.length)s+="<h2>「ほぼいつも」と答えた項目</h2><ul>"+hi.map(function(t){return "<li>"+t+"</li>"}).join("")+"</ul>";
+s+="<div class='box'>"+(Math.max(a,h)>=12?"困りごとが続いていて、仕事や生活に支障がある場合は、精神科・心療内科、または発達障害の専門外来への相談を考えてみてください。上の項目をメモして持っていくと、状況を伝えやすくなります。":"今の点数では強い傾向は出ていません。それでも日常の困りごとが気になるなら、点数にかかわらず相談して大丈夫です。")+"</div><p class='note'>この結果は診断ではなく、ADHDの有無を示すものでもありません。睡眠不足、ストレス、うつや不安など、ほかの原因でも似た状態は起こります。強いつらさや「消えてしまいたい」といった気持ちがあるときは、早めに医療機関や相談窓口を頼ってください。</p>";
+return {h:s,l:"不注意 "+a+" ／ 多動・衝動 "+h}}},
+mb:{n:"16タイプ性格チェック（MBTI風）",s:"16タイプ",d:"4つの軸から、16タイプのどれに近いかを見ます（32問・約5分）",Q:MB,
+L:["そう思わない","あまり思わない","どちらともいえない","ややそう思う","そう思う"],
+intro:"<p><b>32問</b>に5段階で答えると、4つの軸から16タイプのどれに近いかが分かります。「普段の自分に近いか」で、直感で選んでください。</p><div class='box'>MBTIは The Myers-Briggs Company の登録商標です。これは<b>公式の検査ではなく</b>、オリジナルの質問によるMBTI風のチェックです。娯楽と自己理解のヒント用で、診断や能力の判定ではありません。</div>",
+res:function(ans){
+var S=[0,0,0,0],ty="",b="";
+ans.forEach(function(v,k){S[MB[k][0]]+=MB[k][1]*(v-2)});
+S.forEach(function(s,k){var x=AX[k].charAt(0),y=AX[k].charAt(1),pa=Math.round((s+16)/32*100);ty+=s>0?x:y;b+=bar(x+" "+pa+"%",(100-pa)+"% "+y,pa,"var(--ac)","var(--ac2)")});
+return {h:"<h1>結果</h1><div class='type'>"+ty+"</div><div class='nm'>"+TY[ty][0]+"</div><p>"+TY[ty][1]+"</p>"+dt(ty)+"<h2>4つの軸の割合</h2><p class='sub'>E外向／I内向、S感覚／N直観、T思考／F感情、J判断／P知覚。50%に近い軸は、どちらの面も持っています。</p>"+b+cpt(ty)+"<p class='note'>公式のMBTI検査ではなく、診断でも科学的に確立した判定でもありません。タイプは、状況や気分で変わります。自分を知るヒントとして楽しんでください。</p>",l:ty+"（"+TY[ty][0]+"）"}}},
+ss:{n:"ストレス・睡眠チェック",s:"ストレス睡眠",d:"睡眠とストレスの状態を見ます（12問・約3分）",
+Q:[["S","寝つくまでに30分以上かかる夜が多い"],["S","夜中や早朝に目が覚めて、そのあと眠れない"],["S","しっかり寝ても、朝すっきり起きられない"],["S","日中に強い眠気があり、集中できない"],["S","寝る時間や起きる時間が、日によって大きくずれる"],["S","寝る直前までスマホや画面を見てしまう"],["M","ちょっとしたことでイライラしたり、落ち込んだりする"],["M","疲れが取れず、体がだるい"],["M","やる気が出ず、以前楽しめたことが楽しめない"],["M","頭痛・肩こり・胃の不調など、体の不調が続く"],["M","仕事や家事のことが頭から離れず、気が休まらない"],["M","人と会うのが負担に感じる"]],
+L:["まったくない","数日あった","半分以上あった","ほぼ毎日"],
+intro:"<p><b>最近2週間</b>の自分に近いものを、<b>12項目</b>から選んでください。「睡眠」と「ストレス・疲れ」を、別々に見ます。</p><div class='box'><b>これは診断ではありません。</b>体や心の不調は、医師などが診察して判断します。結果は、休み方や相談を考える目安にしてください。</div>",
+res:function(ans){
+var s=0,m=0;ans.forEach(function(v,k){if(TS.ss.Q[k][0]=="S")s+=v;else m+=v});
+var p=s>=12&&m>=12?"睡眠もストレスも、強めに出ています。":s>=12?"睡眠の乱れが、強めに出ています。":m>=12?"ストレスや疲れが、強めに出ています。":Math.max(s,m)>=7?"睡眠かストレスの一部に、ある程度の負担が出ています。":"今のところ、大きな負担は出ていません。";
+var h="<h1>結果</h1><p><b>"+p+"</b></p>"+bar("睡眠",s+" / 18（"+lv(s)+"）",s/18*100,"var(--ac)")+bar("ストレス・疲れ",m+" / 18（"+lv(m)+"）",m/18*100,"var(--ac2)");
+if(s>=7)h+="<h2>睡眠のヒント</h2><ul><li>起きる時間を毎日そろえる</li><li>朝に日光を浴びる</li><li>カフェインは午後遅くから控える</li><li>寝る1時間前は、画面を見る時間を減らす</li></ul>";
+if(m>=7)h+="<h2>休み方のヒント</h2><ul><li>休む時間を、先に予定へ入れる</li><li>ひとりで抱えず、身近な人に話す</li><li>短い散歩など、軽く体を動かす</li></ul>";
+h+="<div class='box'>"+(Math.max(s,m)>=12?"この状態が<b>2週間以上</b>続く、または仕事や生活に支障があるときは、内科、心療内科、精神科、職場の産業医や相談窓口に相談してみてください。":"今は強い負担は出ていませんが、不調が続くようなら、点数にかかわらず相談して大丈夫です。")+"</div><p class='note'>この結果は診断ではありません。睡眠や気分の不調には、さまざまな原因があります。眠れないときに、市販薬やお酒で自己判断の対処を続けるのは避けてください。強いつらさや「消えてしまいたい」といった気持ちがあるときは、早めに医療機関や、お住まいの地域の相談窓口を頼ってください。</p>";
+return {h:h,l:"睡眠 "+s+" ／ ストレス "+m}}},
+bf:{n:"性格5因子チェック（Big Five）",s:"Big Five",d:"研究でよく使われる5つの性格特性を見ます（20問・約3分）",
+Q:[[0,1,"新しい体験や知識に、わくわくする"],[0,1,"芸術や空想の世界に、心を引かれる"],[0,-1,"慣れたやり方を、変えたくない"],[0,-1,"抽象的な話や理論には、あまり興味がない"],
+[1,1,"計画を立てて、そのとおりに実行できる"],[1,1,"やると決めたことは、最後までやり遂げる"],[1,-1,"部屋や持ち物が散らかっていても、気にならない"],[1,-1,"面倒なことは、つい後回しにする"],
+[2,1,"人が多い場でも、すぐに打ち解けられる"],[2,1,"自分から、会話や集まりを盛り上げる"],[2,-1,"大人数の集まりは、疲れてしまう"],[2,-1,"知らない人に話しかけるのは、苦手だ"],
+[3,1,"相手の立場に立って、考えるようにしている"],[3,1,"困っている人を見ると、助けたくなる"],[3,-1,"自分の意見を通すためなら、相手に厳しくなれる"],[3,-1,"他人の失敗や弱さには、あまり関心がない"],
+[4,1,"ストレスがかかっても、気持ちを落ち着けていられる"],[4,1,"小さなことで、くよくよ悩まない"],[4,-1,"ちょっとしたことで、不安になりやすい"],[4,-1,"気分の浮き沈みが、激しいほうだ"]],
+L:["あてはまらない","あまりあてはまらない","どちらともいえない","ややあてはまる","あてはまる"],
+intro:"<p><b>20問</b>に5段階で答えると、<b>開放性・誠実性・外向性・協調性・情緒の安定性</b>の5つの特性が、それぞれ0〜100%で分かります。普段の自分に近いかどうかで、直感で選んでください。</p><div class='box'>研究で使われる「5因子モデル（Big Five）」の考え方に基づいた簡易版です。<b>正式な検査ではなく</b>、診断でもありません。自己理解のヒントとして使ってください。</div>",
+res:function(ans){
+var N=["開放性","誠実性","外向性","協調性","情緒の安定性"],S=[0,0,0,0,0],LV=["低め","中程度","高め"],
+D=[["慣れた方法を大切にし、現実的で堅実なタイプ。","新しいことも慣れたことも、バランスよく楽しめます。","好奇心が強く、新しい発想や経験を求めるタイプ。"],
+["柔軟で、その場に合わせて動くのが得意なタイプ。","計画性と柔軟さを、場面で使い分けられます。","計画的で、責任感が強く、やり遂げるタイプ。"],
+["落ち着いていて、少人数や一人の時間で力を出すタイプ。","場面に応じて、にぎやかさも静けさも楽しめます。","社交的で、人との交流からエネルギーを得るタイプ。"],
+["自分の考えをはっきり主張する、率直なタイプ。","協力と主張のバランスが取れています。","思いやりが深く、人との調和を大切にするタイプ。"],
+["感受性が豊かで、繊細に感じ取るタイプ。休息も大切に。","気持ちの揺れはありつつ、立て直しも上手です。","動じにくく、プレッシャーの中でも落ち着けるタイプ。"]];
+ans.forEach(function(v,k){var q=TS.bf.Q[k];S[q[0]]+=q[1]>0?v:4-v});
+var h="<h1>結果</h1><p class='sub'>5つの特性を、それぞれ0〜100%で表します。高い・低いは、良い悪いではありません。</p>";
+S.forEach(function(s,k){var l=s>=11?2:s>=6?1:0;h+=bar(N[k],Math.round(s/16*100)+"%（"+LV[l]+"）",s/16*100,"var(--ac)")+"<p class='sub'>"+D[k][l]+"</p>"});
+h+="<p class='note'>簡易版のため、正式な性格検査の代わりにはなりません。気分や状況によって、結果は変わります。</p>";
+return {h:h,l:S.map(function(s,k){return N[k].slice(0,2)+Math.round(s/16*100)}).join(" ")}}}};
+var app=document.getElementById("app"),K="sc_v1",t,i,ans;
+function isT(x){return typeof x=="string"&&Object.prototype.hasOwnProperty.call(TS,x)}
+function ld(){try{var d=JSON.parse(localStorage.getItem(K));if(!d||typeof d!="object"||Array.isArray(d))d={};
+d.hist=Array.isArray(d.hist)?d.hist.filter(function(r){return r&&isT(r.t)&&typeof r.time=="number"&&typeof r.l=="string"}).slice(-50):[];
+var p=d.prog;if(p){var T=isT(p.t)?TS[p.t]:null;if(!(T&&Number.isInteger(p.i)&&p.i>=0&&p.i<=T.Q.length&&Array.isArray(p.ans)&&p.ans.length<=T.Q.length&&p.ans.every(function(v){return Number.isInteger(v)&&v>=0&&v<=4})))delete d.prog}
+return {hist:d.hist,prog:d.prog}}catch(e){return {hist:[]}}}
+function sv(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}
+function fmt(x){var D=new Date(x);return (D.getMonth()+1)+"/"+D.getDate()+" "+("0"+D.getHours()).slice(-2)+":"+("0"+D.getMinutes()).slice(-2)}
+var AL="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+function mk(){var a=new Uint8Array(20),s="";crypto.getRandomValues(a);for(var x=0;x<20;x++){s+=AL.charAt(a[x]%32);if(x%5==4&&x<19)s+="-"}return s}
+function b64(u){var s="";u.forEach(function(c){s+=String.fromCharCode(c)});return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function ub(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var r=atob(s),u=new Uint8Array(r.length);for(var x=0;x<r.length;x++)u[x]=r.charCodeAt(x);return u}
+async function dk(key,salt){var m=await crypto.subtle.importKey("raw",new TextEncoder().encode(key.replace(/[^A-Za-z2-9]/g,"").toUpperCase()),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:salt,iterations:200000,hash:"SHA-256"},m,{name:"AES-GCM",length:256},false,["encrypt","decrypt"])}
+async function enc(key,obj){var salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),k=await dk(key,salt),ct=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv:iv},k,new TextEncoder().encode(JSON.stringify(obj)))),o=new Uint8Array(28+ct.length);o.set(salt,0);o.set(iv,16);o.set(ct,28);return "SCH1."+b64(o)}
+async function dec(key,code){if(code.length>60000||key.length>60)throw 0;var u=ub(code.trim().replace(/^SCH1\./,"").replace(/\s+/g,"")),k=await dk(key,u.slice(0,16)),p=await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(16,28)},k,u.slice(28));return JSON.parse(new TextDecoder().decode(p))}
+function cp(id,btn){var e=document.getElementById(id),done=function(ok){btn.textContent=ok?"コピーしました ✓":"コピーできません。文字を長押ししてコピーしてください";setTimeout(function(){btn.textContent="コピー"},3000)};
+e.focus();e.select();e.setSelectionRange(0,e.value.length);
+var fb=function(){var ok=false;try{ok=document.execCommand("copy")}catch(x){}done(ok)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e.value).then(function(){done(true)},fb)}else fb()}
+function xfer(){
+app.innerHTML="<h1>履歴の引き継ぎ</h1><p class='sub'>履歴を暗号化したコードにして、別の端末へ移せます。サーバーは使わず、個人情報も不要です。</p><button class='go' id='bmk'>引き継ぎコードを作る</button><div id='out'></div><h2>コードを読み込む</h2><textarea id='in' rows='4' placeholder='引き継ぎコードを貼り付け'></textarea><input id='ik' placeholder='解読キー（例 ABCDE-FGHJK-LMNPQ-RSTUV）' autocomplete='off'><button class='opt' id='bld'>読み込む</button><p id='ms' class='sub'></p><button class='opt ctr' id='bbk'>メニューに戻る</button>";
+var ms=function(t){document.getElementById("ms").textContent=t};
+document.getElementById("bbk").onclick=home;
+document.getElementById("bmk").onclick=function(){
+var d=ld();if(!d.hist||!d.hist.length){ms("引き継ぐ履歴がまだありません。");return}
+var key=mk();
+enc(key,{hist:d.hist}).then(function(code){
+document.getElementById("out").innerHTML="<h2>1. 解読キー</h2><textarea id='k1' rows='2' readonly></textarea><button class='opt ctr' id='c1'>コピー</button><h2>2. 引き継ぎコード</h2><textarea id='k2' rows='5' readonly></textarea><button class='opt ctr' id='c2'>コピー</button><div class='box'>キーとコードは、<b>別々の場所</b>に保存してください。キーをなくすと、履歴は取り戻せません。スクリーンショットは写真の同期で共有されることがあるので、保存後は消してください。</div>";
+document.getElementById("k1").value=key;document.getElementById("k2").value=code;
+var b1=document.getElementById("c1"),b2=document.getElementById("c2");
+b1.onclick=function(){cp("k1",b1)};b2.onclick=function(){cp("k2",b2)}
+}).catch(function(){ms("コードを作れませんでした。")})};
+document.getElementById("bld").onclick=function(){
+dec(document.getElementById("ik").value,document.getElementById("in").value).then(function(o){
+var add=(Array.isArray(o.hist)?o.hist:[]).filter(function(r){return r&&isT(r.t)&&typeof r.time=="number"&&isFinite(r.time)&&typeof r.l=="string"}).map(function(r){return {t:r.t,time:r.time,l:r.l.slice(0,100)}});
+var d=ld(),seen=Object.create(null);
+d.hist=(d.hist||[]).concat(add).filter(function(r){var q=r.t+r.time;if(seen[q])return false;seen[q]=1;return true}).sort(function(a,b){return a.time-b.time}).slice(-50);
+sv(d);ms(add.length+"件の履歴を読み込みました。メニューで確認できます。")
+}).catch(function(){ms("読み込めません。コードとキーが正しいか確認してください。")})}}
+function okS(){try{localStorage.setItem("sc_t","1");localStorage.removeItem("sc_t");return true}catch(e){return false}}
+function listAll(){
+var d=ld(),h=d.hist||[],s="<h1>これまでの結果</h1><p class='sub'>この端末に保存された結果を、チェックごとに新しい順で表示します。最大50件まで保存されます。</p>",rows=[];
+Object.keys(TS).forEach(function(k){var rs=h.filter(function(r){return r.t==k}).reverse();if(!rs.length)return;
+s+="<h2>"+TS[k].n+"（"+rs.length+"件）</h2><ul>";
+rs.forEach(function(r){rows.push(fmt(r.time)+"　"+r.l);s+="<li class='r'></li>"});s+="</ul>"});
+if(!rows.length)s+="<p>まだ結果がありません。</p>";
+app.innerHTML=s+"<button class='opt ctr' id='bk'>メニューに戻る</button>";
+var el=app.querySelectorAll(".r");rows.forEach(function(x,j){el[j].textContent=x});
+document.getElementById("bk").onclick=home}
+function home(){
+var d=ld(),s="<h1>セルフチェック集</h1><p class='sub'>登録も個人情報の入力も不要です。途中の回答と履歴は、この端末のブラウザにだけ保存されます。</p>"+(okS()?"":"<div class='box'><b>この画面では、回答を保存できないようです。</b>ChromeやSafariなどの通常のブラウザで開くと、自動で保存される場合があります。プライベートモードでは保存されません。</div>");
+for(var k in TS)s+="<button class='opt' data-t='"+k+"'><b>"+TS[k].n+"</b><br><span class='sub'>"+TS[k].d+"</span></button>";
+s+="<button class='opt ctr' id='tr'>履歴を別の端末に移す（引き継ぎコード）</button>";var p=d.prog;
+if(p&&TS[p.t]&&p.i>0&&p.i<TS[p.t].Q.length)s+="<button class='go' id='c' style='background:var(--ac2)'>前回の続きから（"+TS[p.t].s+" "+p.i+" / "+TS[p.t].Q.length+"）</button>";else p=null;
+if(d.hist&&d.hist.length)s+="<h2>履歴（この端末のみ）</h2><ul>"+d.hist.slice().reverse().slice(0,10).map(function(r){return "<li>"+fmt(r.time)+"　"+TS[r.t].s+"：<span class='h'></span></li>"}).join("")+"</ul><button class='opt' id='la'>これまでの結果を一覧で見る</button><button class='opt ctr' id='dl'>保存した記録をすべて削除</button>";else s+="<h2>履歴（この端末のみ）</h2><p class='sub'>まだ結果がありません。チェックを最後まで答えると、ここに自動で保存されます。</p>";s+="<h2>ご利用にあたって</h2><div class='box'><p><b>プライバシー</b>：入力した回答と結果は、お使いの端末のブラウザの中にだけ保存します。運営者を含め、ほかの人や外部のサーバーには送信しません。名前やメールアドレスの入力も不要です。保存した記録は、いつでも画面から削除できます。</p><p><b>免責</b>：ここにあるチェックは、娯楽と自己理解のヒントを目的とした簡易版で、医学的・心理学的な診断ではありません。結果は、医療や専門家の判断の代わりにはなりません。体や心の不調が続くとき、強いつらさがあるときは、医療機関や、お住まいの地域の相談窓口に相談してください。</p><p><b>MBTI</b>は The Myers-Briggs Company の登録商標です。このページは公式の検査ではありません。</p></div>";
+app.innerHTML=s;
+var hs=app.querySelectorAll(".h");if(d.hist)d.hist.slice().reverse().slice(0,10).forEach(function(r,k){hs[k].textContent=r.l});
+[].forEach.call(app.querySelectorAll("[data-t]"),function(b){b.onclick=function(){intro(b.getAttribute("data-t"))}});
+document.getElementById("tr").onclick=xfer;var c=document.getElementById("c");if(c)c.onclick=function(){t=p.t;i=p.i;ans=p.ans;show()};
+var la=document.getElementById("la");if(la)la.onclick=listAll;var dl=document.getElementById("dl");if(dl)dl.onclick=function(){try{localStorage.removeItem(K)}catch(e){}home()}}
+function intro(k){t=k;app.innerHTML="<h1>"+TS[k].n+"</h1>"+TS[k].intro+"<button class='go' id='s'>はじめる</button><button class='opt ctr' id='h'>メニューに戻る</button>";
+document.getElementById("s").onclick=function(){i=0;ans=[];var d=ld();delete d.prog;sv(d);show()};
+document.getElementById("h").onclick=home}
+function show(){
+var T=TS[t],n=T.Q.length;
+app.innerHTML="<div class='bar'><i style='width:"+(i/n*100)+"%'></i></div><div class='sub'>"+T.s+"　"+(i+1)+" / "+n+"</div><div class='q'></div><div id='o'></div>"+(i>0?"<button class='opt ctr' id='b'>前の質問に戻る</button>":"")+"<button class='opt ctr' id='m'>やめてメニューへ（途中まで保存されます）</button>";
+var q=T.Q[i],oc=Array.isArray(q[q.length-1]),os=oc?q[q.length-1]:T.L;app.querySelector(".q").textContent=oc?q[0]:q[q.length-1];
+var o=document.getElementById("o");
+os.forEach(function(x,v){var b=document.createElement("button");b.className="opt";b.textContent=x;b.onclick=function(){ans[i]=v;i++;if(i<n){var d=ld();d.prog={t:t,i:i,ans:ans};sv(d);show()}else fin()};o.appendChild(b)});
+var bk=document.getElementById("b");if(bk)bk.onclick=function(){i--;show()};
+document.getElementById("m").onclick=function(){if(i>0){var d=ld();d.prog={t:t,i:i,ans:ans};sv(d)}home()}}
+function fin(){
+var r=TS[t].res(ans),d=ld();
+d.hist=(d.hist||[]).concat([{t:t,time:Date.now(),l:r.l}]).slice(-50);delete d.prog;sv(d);
+app.innerHTML=r.h+"<button class='go' id='r'>もう一度チェックする</button><button class='opt ctr' id='m'>メニューに戻る</button>";
+document.getElementById("r").onclick=function(){intro(t)};document.getElementById("m").onclick=home}
+home();
+</script>
+</body>
+</html>
